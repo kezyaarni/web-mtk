@@ -235,3 +235,66 @@
                 font-size: 1.1em;
             }
         }
+
+        /* ================= QUIZ ================= */
+.quiz-section {
+    margin-top: 60px
+}
+.contoh-soal-title {
+    background: #f8bbd0;
+}
+
+.quiz-box {
+    max-width: 600px;
+    margin: auto;
+    background: linear-gradient( #b3e5fc);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#question {
+    font-size: 1.1em;
+    margin-bottom: 20px;
+}
+
+.options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.options button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: #5c6bc0;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.options button:hover {
+    background: #3949ab;
+}
+
+#restartBtn {
+    display: none;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: #ff7043;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+/* ================= END QUIZ ================= */
