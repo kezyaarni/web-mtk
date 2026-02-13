@@ -28,7 +28,57 @@ const questions = [
             "(x - 1)² + (y + 6)² = 100"
         ],
         answer: 0
-    }
+    },
+    {
+    question: "Tentukan persamaan lingkaran yang berpusat di P(4,3) dan berjari-jari 6",
+    options: [
+      "(x + 4)^2 + (y + 3)^2 = 36",
+      "(x - 4)^2 + (y - 3)^2 = 12",
+      "(x - 4)^2 + (y - 3)^2 = 36",
+      "(x - 6)^2 + (y - 3)^2 = 36"
+    ],
+    answer: 2
+  },
+  {
+    question: "Tentukan persamaan lingkaran yang berpusat di P(5, -2) dan berjari-jari 3√2",
+    options: [
+      "(x - 5)^2 + (y - 2)^2 = 18",
+      "(x + 5)^2 + (y - 2)^2 = 18",
+      "(x - 5)^2 + (y + 2)^2 = 9",
+      "(x - 5)^2 + (y + 2)^2 = 18"
+    ],
+    answer: 3
+  },
+  {
+    question: "Tentukan persamaan lingkaran yang berpusat di P(-4, -3) dan berjari-jari 6√2",
+    options: [
+      "(x - 4)^2 + (y - 3)^2 = 72",
+      "(x + 4)^2 + (y + 3)^2 = 72",
+      "(x + 4)^2 + (y - 3)^2 = 36",
+      "(x - 4)^2 + (y + 3)^2 = 72"
+    ],
+    answer: 1
+  },
+  {
+    question: "Persamaan lingkaran yang berpusat di A(3,2) dan berjari-jari 5 adalah",
+    options: [
+      "(x + 3)^2 + (y + 2)^2 = 25",
+      "(x - 3)^2 + (y - 2)^2 = 10",
+      "(x - 3)^2 + (y - 2)^2 = 25",
+      "(x - 5)^2 + (y - 2)^2 = 25"
+    ],
+    answer: 2
+  },
+  {
+    question: "Tentukan persamaan lingkaran yang berpusat di P(2, -3) dan berjari-jari 4",
+    options: [
+      "(x + 2)^2 + (y - 3)^2 = 16",
+      "(x - 2)^2 + (y - 3)^2 = 16",
+      "(x - 2)^2 + (y + 3)^2 = 16",
+      "(x + 2)^2 + (y + 3)^2 = 16"
+    ],
+    answer: 2
+  }
 ];
 
 let index = 0;
