@@ -319,6 +319,32 @@
             </div>
         </div>
 
+<!-- ================= QUIZ SECTION ================= -->
+<section class="quiz-section">
+    <h2 class="contoh-soal-title">Quiz Interaktif</h2>
+
+    <div class="quiz-box">
+        <div class="quiz-header">
+            <span id="timer">Waktu: 60</span>
+            <span id="score">Skor: 0</span>
+        </div>
+
+        <p id="question"></p>
+
+        <div class="options">
+            <button onclick="checkAnswer(0)"></button>
+            <button onclick="checkAnswer(1)"></button>
+            <button onclick="checkAnswer(2)"></button>
+            <button onclick="checkAnswer(3)"></button>
+        </div>
+
+        <button id="restartBtn" onclick="restartQuiz()">🔄 Ulangi Quiz</button>
+    </div>
+</section>
+<!-- ================= END QUIZ ================= -->
+
+<script src="script.js"></script>
+
         <footer>
             © 2026 Materi Persamaan Lingkaran
         </footer>
